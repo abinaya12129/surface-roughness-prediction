@@ -1,2 +1,2 @@
-# surface-roughness-prediction
+# Surface-roughness-prediction
 Machine Learning-Based Surface Roughness Prediction in Turning Operations
